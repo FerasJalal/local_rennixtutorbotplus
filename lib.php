@@ -2,6 +2,10 @@
 defined('MOODLE_INTERNAL') || die();
 
 function local_rennixtutorbotplus_extend_navigation_course($navigation, $course, $context) {
+    // Superseded by the LTI "Rennix Analytics" External Tool activity -- nav link
+    // disabled so the course doesn't show both entry points side by side.
+    return;
+
     if (!has_capability('local/rennixtutorbotplus:view', $context)) {
         return;
     }
